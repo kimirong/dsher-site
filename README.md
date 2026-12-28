@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="dsher.cn —— 玩转 DeepSeek Harness (dsh) 的社区落地页，纯静态、中英双语、深色科技风" />
+  <img src="./assets/readme/hero-desktop.svg" width="100%" alt="dsher.cn —— 玩转 DeepSeek Harness (dsh) 的社区落地页，纯静态、中英双语、深色科技风" />
 </p>
 
 # dsher.cn
@@ -13,7 +13,7 @@
 ## 预览
 
 <p align="center">
-  <img src="./assets/readme/preview.png" width="100%" alt="dsher.cn 页面截图：桌面端展示、特性卡片、快速上手与社区入口" />
+  <img src="./assets/readme/preview-home.png" width="100%" alt="dsher.cn 首页截图：DeepSeek Harness 桌面端展示与 macOS / Windows 官方下载入口" />
 </p>
 
 ## 这是什么
@@ -62,7 +62,7 @@ dsher-site/
 ├── assets/
 │   ├── og-image.png      # 社交分享图（1200×630）
 │   ├── og.svg            # OG 图的 SVG 源文件
-│   └── readme/           # README 视觉素材（hero.svg / preview.png）
+│   └── readme/           # README 视觉素材（hero-desktop.svg / preview-home.png）
 ```
 
 ## 桌面端下载
