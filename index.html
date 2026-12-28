@@ -75,16 +75,16 @@
     <!-- ============ HERO ============ -->
     <section class="hero">
       <div class="hero-inner">
-        <span class="badge"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.badge">DeepSeek Harness 社区站 · 非官方</span></span>
+        <span class="badge"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.badge">DeepSeek Harness 桌面端 · 现已发布</span></span>
         <h1 class="hero-title">
           <span class="hero-word" aria-hidden="true">$ </span>dsher
         </h1>
         <p class="hero-tagline" data-i18n="hero.tagline">玩转 dsh 的人，都叫 <em>dsher</em>。</p>
-        <p class="hero-sub" data-i18n="hero.sub">dsh（DeepSeek Harness）是 DeepSeek AI 开源的 agent 运行框架——<strong>一切皆插件</strong>。今天它正式亮相，而这里，是 dshers 的聚集地。</p>
+        <p class="hero-sub" data-i18n="hero.sub">dsh（DeepSeek Harness）是 DeepSeek AI 开源的 agent 运行框架——<strong>一切皆插件</strong>。桌面端现已发布，支持后台运行和本地文件读写，更方便地处理长时间、复杂任务。</p>
         <div class="hero-cta">
-          <a class="btn btn--primary" href="#quickstart" data-i18n="hero.ctaStart">快速上手</a>
+          <a class="btn btn--primary" href="https://www.deepseek.com/download/" target="_blank" rel="noopener"><span class="cta-emoji" aria-hidden="true">⬇</span><span data-i18n="hero.ctaDownload">下载桌面端</span></a>
           <a class="btn btn--ghost" href="/plugins"><span class="cta-emoji" aria-hidden="true">🧩</span><span data-i18n="hero.ctaPlugins">插件市场</span></a>
-          <a class="btn btn--ghost" href="#about" data-i18n="hero.ctaAbout">先看看是什么 →</a>
+          <a class="btn btn--ghost" href="#quickstart" data-i18n="hero.ctaStart">快速上手</a>
         </div>
         <a class="hero-community" href="https://bbs.dsher.cn" target="_blank" rel="noopener">
           <span class="hero-community-icon" aria-hidden="true">💬</span>
@@ -94,20 +94,38 @@
         </a>
       </div>
 
-      <!-- terminal -->
-      <div class="terminal" role="img" aria-label="dsh 终端会话演示">
-        <div class="terminal-bar">
+      <!-- desktop app showcase -->
+      <div class="desktop">
+        <div class="desktop-bar">
           <span class="traffic" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span class="terminal-title">dsher@dsh: ~</span>
-          <span class="terminal-dot" aria-hidden="true"></span>
+          <span class="desktop-bar-title" data-i18n="desktop.window">DeepSeek Harness — 桌面端</span>
+          <span class="desktop-status"><span class="dot" aria-hidden="true"></span><span data-i18n="desktop.status">现已发布</span></span>
         </div>
-        <pre class="terminal-body" id="terminal-body"><code><span class="t-line"><span class="t-prompt">$ </span><span class="t-cmd" data-i18n="term.cmd1">npx @deepseek-ai/dsh web</span></span>
-<span class="t-line t-dim" data-i18n="term.line1">▶ DeepSeek Harness 已就绪</span>
-<span class="t-line t-dim" data-i18n="term.line2">  Web UI → http://127.0.0.1:3080</span>
-<span class="t-line t-dim" data-i18n="term.line3">  一切皆插件 · powered by Cordis</span>
-<span class="t-line"><span class="t-prompt">$ </span><span class="t-cmd" data-i18n="term.cmd2">echo "hello, dsher"</span></span>
-<span class="t-line t-out" data-i18n="term.out">hello, dsher 🚀</span>
-<span class="t-line"><span class="t-prompt t-cursor">$ </span><span class="t-cursor-block" aria-hidden="true"></span></span></code></pre>
+        <div class="desktop-body">
+          <div class="desktop-head">
+            <span class="desktop-icon" aria-hidden="true">dsh</span>
+            <div class="desktop-head-text">
+              <h2 class="desktop-name" data-i18n="desktop.title">DeepSeek Harness 桌面端</h2>
+              <p class="desktop-sub" data-i18n="desktop.sub">开箱即用——支持后台运行和本地文件读写，更方便地处理长时间、复杂任务。</p>
+            </div>
+          </div>
+          <ul class="desktop-feats">
+            <li data-i18n="desktop.f1">后台运行</li>
+            <li data-i18n="desktop.f2">本地文件读写</li>
+            <li data-i18n="desktop.f3">长时间任务</li>
+          </ul>
+          <div class="desktop-downloads">
+            <a class="desktop-dl" href="https://download.deepseek.com/desktop/dsh-latest-macos-arm64.dmg" target="_blank" rel="noopener">
+              <span class="desktop-dl-title"><span class="desktop-dl-arrow" aria-hidden="true">↓</span><span data-i18n="desktop.mac">下载 macOS 版</span></span>
+              <span class="desktop-dl-req" data-i18n="desktop.macReq">Apple 芯片 · macOS 13 或更高版本</span>
+            </a>
+            <a class="desktop-dl" href="https://download.deepseek.com/desktop/dsh-latest-windows-x64.exe" target="_blank" rel="noopener">
+              <span class="desktop-dl-title"><span class="desktop-dl-arrow" aria-hidden="true">↓</span><span data-i18n="desktop.win">下载 Windows 版</span></span>
+              <span class="desktop-dl-req" data-i18n="desktop.winReq">Windows 10 或更高版本 · x64</span>
+            </a>
+          </div>
+          <p class="desktop-note"><span data-i18n="desktop.note">当前版本仍在持续迭代中</span> · <a href="https://www.deepseek.com/download/" target="_blank" rel="noopener" data-i18n="desktop.all">查看全部下载与说明 →</a></p>
+        </div>
       </div>
     </section>
 

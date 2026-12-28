@@ -13,7 +13,7 @@
 ## 预览
 
 <p align="center">
-  <img src="./assets/readme/preview.png" width="100%" alt="dsher.cn 页面截图：终端 hero、特性卡片、快速上手与社区入口" />
+  <img src="./assets/readme/preview.png" width="100%" alt="dsher.cn 页面截图：桌面端展示、特性卡片、快速上手与社区入口" />
 </p>
 
 ## 这是什么
