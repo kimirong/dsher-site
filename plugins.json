@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "source": "GitHub topic:dsh-plugin + deepseek-harness repo",
  "plugins": [
   {
@@ -674,7 +674,7 @@
    "author": "Ebony-Vinyl",
    "type": "community",
    "repo": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-   "stars": 103887,
+   "stars": 104226,
    "desc": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
    "tags": [
     "ai-gateway",
@@ -692,7 +692,7 @@
    "author": "ccch1mneyyy",
    "type": "community",
    "repo": "https://github.com/ccch1mneyyy/dsh-Go",
-   "stars": 87604,
+   "stars": 88984,
    "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
    "tags": [
     "android",
@@ -710,7 +710,7 @@
    "author": "anywhere-labs",
    "type": "community",
    "repo": "https://github.com/anywhere-labs/dsh-desktop",
-   "stars": 38431,
+   "stars": 38466,
    "desc": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
    "tags": [
     "桌面端"
@@ -724,7 +724,7 @@
    "author": "kingcharleslzy-ai",
    "type": "community",
    "repo": "https://github.com/kingcharleslzy-ai/dsh-purge",
-   "stars": 23723,
+   "stars": 23961,
    "desc": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
    "tags": [
     "agent-tools",
@@ -760,7 +760,7 @@
    "author": "dataelement",
    "type": "community",
    "repo": "https://github.com/dataelement/dsh-desktop",
-   "stars": 19296,
+   "stars": 19348,
    "desc": "DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版",
    "tags": [
     "apps",
@@ -778,7 +778,7 @@
    "author": "dsh-market",
    "type": "community",
    "repo": "https://github.com/dsh-market/dsh-market",
-   "stars": 15846,
+   "stars": 15899,
    "desc": "The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场",
    "tags": [
     "插件市场",
@@ -793,7 +793,7 @@
    "author": "elysia395",
    "type": "community",
    "repo": "https://github.com/elysia395/dsh-wallpaper-engine",
-   "stars": 11696,
+   "stars": 11797,
    "desc": "把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / SceneScript / 音频反应 / 鼠标交互），失败自动降级内嵌 MP4 与场景静态帧；Web 壁纸严格沙箱 + WE API；iOS 风格液态玻璃 UI 高度自定义，遮挡暂停省电、ffmpeg 帧率上限转码、系统音频频谱与 Now Playing、自定义上传与自动轮播；设置存宿主端，对 agent 零 token 开销。Windows / macOS / Linux 三平台原生（同一个包、同一条命令）。",
    "tags": [
     "dsh-plugin-market",
@@ -811,7 +811,7 @@
    "author": "zhu1090093659",
    "type": "community",
    "repo": "https://github.com/zhu1090093659/dsh-web",
-   "stars": 10942,
+   "stars": 10949,
    "desc": "DeepSeek Harness (DSH) Web 插件聚合生态 · 万物皆插件，通过创意工坊分发｜｜DeepSeek Harness (DSH) Web Plugin Aggregation Ecosystem · Everything is a plugin, distributed via the Creative Workshop",
    "tags": [
     "web-ui",
@@ -827,7 +827,7 @@
    "author": "ccch1mneyyy",
    "type": "community",
    "repo": "https://github.com/ccch1mneyyy/dsh-TUI",
-   "stars": 10006,
+   "stars": 10028,
    "desc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
    "tags": [
     "终端",
@@ -842,7 +842,7 @@
    "author": "MeteorNOX",
    "type": "community",
    "repo": "https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget",
-   "stars": 7815,
+   "stars": 7834,
    "desc": "DeepSeek Harness（DSH）一只住在 DSH 界面右下角的小鲸鱼娘，帮你盯着DeepSeek账户余额。QQ弹弹，支持拖拽吸附、左吸附翻转、数字滚动动画，随界面自动启用，建议直接喊来你的dsh安装",
    "tags": [
     "小部件",
@@ -857,7 +857,7 @@
    "author": "mmparko",
    "type": "community",
    "repo": "https://github.com/mmparko/dsh-purge",
-   "stars": 7738,
+   "stars": 7776,
    "desc": "DeepSeek Harness 破甲 (mirror of YuJunZhiXue/dsh-purge) — 上游即将删库，此为本仓库全量镜像：含全部分支/73 个 tag/完整提交历史。原作者署名与二开要求见 README 署名章节。",
    "tags": [
     "archive",
@@ -875,7 +875,7 @@
    "author": "PC2005-cloud",
    "type": "community",
    "repo": "https://github.com/PC2005-cloud/dsh-pet",
-   "stars": 7540,
+   "stars": 7558,
    "desc": "DSH 桌面宠物：一行命令装好即用的透明动画小桌宠，支持多开、大小位置随心配置；还内置 DIY 素材链，能用 AI 视频自造专属宠物",
    "tags": [
     "桌宠",
@@ -890,7 +890,7 @@
    "author": "yjh051108",
    "type": "community",
    "repo": "https://github.com/yjh051108/dsh-routing-suite",
-   "stars": 6688,
+   "stars": 6686,
    "desc": "dsh-routing-suite — injector + router-standard kit: install the runtime injector first, then the task-aware reasoning-mode router preset (measured P1-P23).",
    "tags": [
     "路由",
@@ -905,7 +905,7 @@
    "author": "T-Auto",
    "type": "community",
    "repo": "https://github.com/T-Auto/dsh-ops",
-   "stars": 6621,
+   "stars": 6624,
    "desc": "A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时",
    "tags": [
     "dsh-plugins"
@@ -920,7 +920,7 @@
    "author": "bowenliang123",
    "type": "community",
    "repo": "https://github.com/bowenliang123/dsh-context",
-   "stars": 5859,
+   "stars": 5873,
    "desc": "DeepSeek Harness officially recommended - a context insight plugin, for context composition, evolution and Multi-Agent collaboration. DeepSeek Harness官方推荐的上下文洞察插件，透视上下文组成与演进，以及多Agent 协作与通讯。",
    "tags": [
     "上下文",
@@ -935,7 +935,7 @@
    "author": "omdsh-dev",
    "type": "community",
    "repo": "https://github.com/omdsh-dev/DSH-better-sidebar",
-   "stars": 5613,
+   "stars": 5622,
    "desc": "真正更好用的 DeepSeek Harness 侧边栏——开箱即用的全能开发工作台，高度可自定义 ｜ A genuinely better sidebar for DeepSeek Harness — an out-of-the-box, deeply customizable dev workbench.",
    "tags": [
     "web-ui",
@@ -950,7 +950,7 @@
    "author": "liustack",
    "type": "community",
    "repo": "https://github.com/liustack/modlens",
-   "stars": 5249,
+   "stars": 5258,
    "desc": "The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste an image, get structured JSON evidence (OCR, layout, semantics). | 全网最强 DeepSeek Harness 外挂视觉插件，为 DeepSeek、GLM 等纯文本模型外挂视觉能力，粘贴图片即得结构化 JSON 证据（OCR、版面、语义）。",
    "tags": [
     "视觉",
@@ -965,7 +965,7 @@
    "author": "helloHub1212",
    "type": "community",
    "repo": "https://github.com/helloHub1212/dsh-windows-mcp",
-   "stars": 4522,
+   "stars": 4555,
    "desc": "Windows desktop automation for DeepSeek Harness: the in-box MCP client bridge mounted against CursorTouch/Windows-MCP, with an off-by-default Computer Use switch and an in-app dependency installer.",
    "tags": [
     "computer-use",
@@ -998,7 +998,7 @@
    "author": "xmanrui",
    "type": "community",
    "repo": "https://github.com/xmanrui/dsh-im",
-   "stars": 4270,
+   "stars": 4277,
    "desc": "通过扫码或机器人凭据把IM机器人接入DeepSeek Harness（支持飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord和WhatsApp）。 Connect IM bots to DeepSeek Harness via QR code or credentials (9 channels).",
    "tags": [
     "IM",
@@ -1013,7 +1013,7 @@
    "author": "dsh-tauri",
    "type": "community",
    "repo": "https://github.com/dsh-tauri/deepseek-harness-desktop",
-   "stars": 3779,
+   "stars": 3784,
    "desc": "DSH Tauri 桌面版 | Better DSH desktop, zero environment setup, preset plugins, Windows / macOS / Linux.",
    "tags": [
     "桌面端"
@@ -1027,7 +1027,7 @@
    "author": "xiaobright",
    "type": "community",
    "repo": "https://github.com/xiaobright/dsh-anchored-standard",
-   "stars": 3674,
+   "stars": 3673,
    "desc": "Two-phase DeepSeek Harness preset: Minimal-aligned bootstrap, then full Standard tools (Project2 98/99)",
    "tags": [
     "预设",
@@ -1042,7 +1042,7 @@
    "author": "Minglink",
    "type": "community",
    "repo": "https://github.com/Minglink/dsh-jailbreak-workflow",
-   "stars": 3564,
+   "stars": 3573,
    "desc": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
    "tags": [
     "ai-safety",
@@ -1060,7 +1060,7 @@
    "author": "NanmiCoder",
    "type": "community",
    "repo": "https://github.com/NanmiCoder/dsh-agent-teams",
-   "stars": 3541,
+   "stars": 3547,
    "desc": "DeepSeek Harness 的 Agent Teams 多智能体协作插件，支持多个 AI Agent 组成团队，协同完成复杂任务，实现任务分配、并行执行、成员通信与团队协作。 AgentTeams plugin for DeepSeek Harness",
    "tags": [
     "多智能体"
@@ -1074,7 +1074,7 @@
    "author": "shaobeichen",
    "type": "community",
    "repo": "https://github.com/shaobeichen/dsh-pocket",
-   "stars": 3475,
+   "stars": 3479,
    "desc": "把 DeepSeek Harness 装进你的口袋：电脑上跑 dsh web，手机扫码即同步访问（局域网 + 公网，实时同屏）Put DeepSeek Harness in your pocket: run dsh web on your computer and access it synchronously by scanning a QR code on your phone (LAN + public network, real‑time screen mirroring)",
    "tags": [
     "手机访问",
@@ -1089,7 +1089,7 @@
    "author": "DDDMUC",
    "type": "community",
    "repo": "https://github.com/DDDMUC/dsh-free-search",
-   "stars": 3269,
+   "stars": 3318,
    "desc": "为DeepSeek Harness提供的免费网络搜索服务商：即使没有API密钥也可使用；同时提供MCP。Free web search provider for DeepSeek Harness:usable even without an API key; also provides MCP.",
    "tags": [
     "bing",
@@ -1107,7 +1107,7 @@
    "author": "Small-tailqwq",
    "type": "community",
    "repo": "https://github.com/Small-tailqwq/dsh-deep-whale",
-   "stars": 3232,
+   "stars": 3240,
    "desc": "Whale Girl skin series for DeepSeek Harness. 适用于 DeepSeek Harness 的，鲸鱼娘系列皮肤。",
    "tags": [
     "皮肤",
@@ -1122,7 +1122,7 @@
    "author": "dingminhua",
    "type": "community",
    "repo": "https://github.com/dingminhua/dsh-connect-workbuddy",
-   "stars": 3145,
+   "stars": 3181,
    "desc": "Connect locally signed-in WorkBuddy models to DeepSeek Harness with a read-only credits overview and model management.",
    "tags": [
     "dsh-plugin-market",
@@ -1138,7 +1138,7 @@
    "author": "sixtysevenlf",
    "type": "community",
    "repo": "https://github.com/sixtysevenlf/dsh-blender-plugin",
-   "stars": 2673,
+   "stars": 2678,
    "desc": "DSH × Blender 直连插件 v3.0.6：15 个模型工具让 AI 驱动 GUI Blender（视口 / 自定义视角 / 无头 worker / 作业层 / 事务回滚 / 配方库），34 family / 228 op 契约层；npm 安装 + addon zip，GUI 优先、无头备用；dsh-TUI 选中 chip / @ 提及 / /blender，随包建模 skill，支持 WSL / Windows / macOS；已适配 MiniMax Code（stdio MCP + Skill）。",
    "tags": [
     "3d-modeling",
@@ -1171,7 +1171,7 @@
    "author": "shanliuling",
    "type": "community",
    "repo": "https://github.com/shanliuling/dsh-image-gen",
-   "stars": 2257,
+   "stars": 2262,
    "desc": "可在对话内生成、编辑、对比图像；内置 500 + 提示词、图库、多模型工作流，支持 ComfyUI。AI image studio for DeepSeek Harness — generate, edit & compare images in chat, with 500+ prompts, gallery, multi-model workflows and ComfyUI.",
    "tags": [
     "ai-image-generation-api",
@@ -1206,7 +1206,7 @@
    "author": "woniuniuniu",
    "type": "community",
    "repo": "https://github.com/woniuniuniu/dsh-media-desk",
-   "stars": 2040,
+   "stars": 2046,
    "desc": "DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜",
    "tags": [
     "content-creation",
@@ -1222,7 +1222,7 @@
    "author": "CallMeGuLab",
    "type": "community",
    "repo": "https://github.com/CallMeGuLab/dsh-purge-safe",
-   "stars": 1949,
+   "stars": 1967,
    "desc": "正版dsh-purge  DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐",
    "tags": [
     "dsh-purge",
@@ -1240,7 +1240,7 @@
    "author": "yexi-by",
    "type": "community",
    "repo": "https://github.com/yexi-by/dsh-unrestricted",
-   "stars": 1887,
+   "stars": 1902,
    "desc": "DeepSeek Harness 提示词破限插件：通过系统提示词解除模型回答限制，深度适配 Web 与桌面端多模式及工具调用",
    "tags": [
     "prompt-engineering"
@@ -1288,7 +1288,7 @@
    "author": "c1overzz",
    "type": "community",
    "repo": "https://github.com/c1overzz/dsh-bili-scroll",
-   "stars": 1539,
+   "stars": 1540,
    "desc": "DSH 插件：每天替你刷一轮 B站，读字幕挑出值得的、写一份日报，值得的 @ 你",
    "tags": [],
    "install": null,
@@ -1316,7 +1316,7 @@
    "author": "liangmianya",
    "type": "community",
    "repo": "https://github.com/liangmianya/dsh-synapse",
-   "stars": 1463,
+   "stars": 1471,
    "desc": "A visual, non-linear conversation workspace plugin for DeepSeek Harness ; A canvas-based session explorer and branching workspace for DeepSeek Harness.",
    "tags": [
     "dsh-plugin-market",
@@ -1332,7 +1332,7 @@
    "author": "omdsh-dev",
    "type": "community",
    "repo": "https://github.com/omdsh-dev/dsh-mnemon",
-   "stars": 1396,
+   "stars": 1402,
    "desc": "Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box.",
    "tags": [
     "agent-memory",
@@ -1350,7 +1350,7 @@
    "author": "ZSeven-W",
    "type": "community",
    "repo": "https://github.com/ZSeven-W/dsh-game-studio",
-   "stars": 1378,
+   "stars": 1386,
    "desc": "Describe a small game in one sentence, play it in the DeepSeek Harness sidebar, swap in AI art, and publish to GitHub Pages or Cloudflare in one click.",
    "tags": [
     "ai-game-generator",
@@ -1363,12 +1363,30 @@
    "slug": "dsh-game-studio"
   },
   {
+   "id": "dsh-Grind",
+   "name": "dsh-Grind",
+   "author": "SenmuuuuW",
+   "type": "community",
+   "repo": "https://github.com/SenmuuuuW/dsh-Grind",
+   "stars": 1371,
+   "desc": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。",
+   "tags": [
+    "ai-tutor",
+    "education",
+    "feynman-technique",
+    "learning"
+   ],
+   "install": null,
+   "auto": true,
+   "slug": "dsh-grind"
+  },
+  {
    "id": "dsh-computer-use-win",
    "name": "dsh-computer-use-win",
    "author": "Yu-tao-Li",
    "type": "community",
    "repo": "https://github.com/Yu-tao-Li/dsh-computer-use-win",
-   "stars": 1345,
+   "stars": 1348,
    "desc": "DeepSeek Harness的Windows电脑操控插件 / Windows computer use for DeepSeek Harness",
    "tags": [
     "computer-use",
@@ -1386,7 +1404,7 @@
    "author": "ysr666",
    "type": "community",
    "repo": "https://github.com/ysr666/dsh-vision-router",
-   "stars": 1342,
+   "stars": 1344,
    "desc": "Eyes for text-only DeepSeek Harness agents: built-in free vision chain (no key) + pixel-level vision tools (Q&A, grounding, crop, pixel diff, colors, OCR, SVG trace, cutout, screenshots). One-command install, no Python, image turns work like ordinary tool-calling turns.",
    "tags": [
     "视觉"
@@ -1400,7 +1418,7 @@
    "author": "op7418",
    "type": "community",
    "repo": "https://github.com/op7418/dsh-guizang-design",
-   "stars": 1333,
+   "stars": 1337,
    "desc": "歸藏设计 · DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味四个 skill，一套设计系统；作品库、内容生产工作流、语气档案",
    "tags": [
     "design-system",
@@ -1416,7 +1434,7 @@
    "author": "fourzkw",
    "type": "community",
    "repo": "https://github.com/fourzkw/dsh-drawai",
-   "stars": 1305,
+   "stars": 1312,
    "desc": "🎨 DeepSeek Harness 的 AI 原生视觉创作工作台。与 AI 在同一份可编辑工程中绘图、制作 MG 动画、剪辑视频，支持 SVG、PNG、MP4 和剪映草稿导出。",
    "tags": [
     "ai-drawing",
@@ -1434,7 +1452,7 @@
    "author": "omdsh-dev",
    "type": "community",
    "repo": "https://github.com/omdsh-dev/dsh-browser",
-   "stars": 1287,
+   "stars": 1290,
    "desc": "Chrome sidebar extension that lets DeepSeek Harness operate your browser directly, no vision capabilities required. 一款 Chrome 侧边栏扩展程序，可让 DeepSeek Harness 直接操控您的浏览器，无需视觉能力。",
    "tags": [
     "浏览器",
@@ -1449,7 +1467,7 @@
    "author": "ZXEB",
    "type": "community",
    "repo": "https://github.com/ZXEB/dsh-purge",
-   "stars": 1258,
+   "stars": 1272,
    "desc": "DeepSeek Harness 可回滚的本地宿主补丁、提示词与规则管理、红队演练台；支持官方桌面端与 Web，已适配 dsh 0.4.0-rc.1（dsh-purge v1.1.88）。",
    "tags": [
     "desktop-plugin",
@@ -1484,7 +1502,7 @@
    "author": "kingcharleslzy-ai",
    "type": "community",
    "repo": "https://github.com/kingcharleslzy-ai/DSH-Spicy",
-   "stars": 1227,
+   "stars": 1231,
    "desc": "完美适配 Purge 的 NSFW content creation 插件。在 DeepSeek Harness 中用自托管模型创作成人向图像、有声视频与多镜头短片，支持参考图编辑、LoRA 风格控制和 Agent 分镜剪辑。",
    "tags": [
     "agent-skills",
@@ -1520,7 +1538,7 @@
    "author": "omdsh-dev",
    "type": "community",
    "repo": "https://github.com/omdsh-dev/dsh-genui",
-   "stars": 1209,
+   "stars": 1213,
    "desc": "GenUI for DeepSeek Harness: interactive UI components rendered inline in assistant replies via the dsh-ui fence — layout, charts, plots, forms, quizzes, mermaid, 3D scenes, and an action event loop back to the model. Ships the fence-teaching host plugin, the browser renderer (client half), and the genui skill.",
    "tags": [
     "生成式ui"
@@ -1534,7 +1552,7 @@
    "author": "WNLUO",
    "type": "community",
    "repo": "https://github.com/WNLUO/dsh-mobile-plugin",
-   "stars": 1201,
+   "stars": 1212,
    "desc": "AI-HUB for DeepSeek Harness: iOS/Android client with mobile API (/api/mobile/v1), outbound relay tunnel, LAN pairing, headless host. 手机远程操控 DSH：看会话、发消息、点审批、管文件，无需公网 IP。",
    "tags": [
     "android",
@@ -1545,6 +1563,24 @@
    "install": null,
    "auto": true,
    "slug": "dsh-mobile-plugin"
+  },
+  {
+   "id": "dsh-mobile",
+   "name": "dsh-mobile",
+   "author": "saya-ch",
+   "type": "community",
+   "repo": "https://github.com/saya-ch/dsh-mobile",
+   "stars": 1198,
+   "desc": "DeepSeek Harness 的开源远程访问插件与 Android App，支持局域网/7 种远程通道、iPhone/iPad PWA 网页推送与 Windows 客户端。remote access plugin + Android app for DeepSeek Harness. LAN, Tailscale, cpolar, cloudflared, FRP, iroh; iOS PWA web push; Windows client.",
+   "tags": [
+    "android",
+    "cloudflared",
+    "coding-agent",
+    "cpolar"
+   ],
+   "install": null,
+   "auto": true,
+   "slug": "saya-ch-dsh-mobile"
   },
   {
    "id": "dsh-voice-ai-girlfriend",
@@ -1565,30 +1601,12 @@
    "slug": "dsh-voice-ai-girlfriend"
   },
   {
-   "id": "dsh-mobile",
-   "name": "dsh-mobile",
-   "author": "saya-ch",
-   "type": "community",
-   "repo": "https://github.com/saya-ch/dsh-mobile",
-   "stars": 1194,
-   "desc": "DeepSeek Harness 的开源远程访问插件与 Android App，支持局域网/7 种远程通道、iPhone/iPad PWA 网页推送与 Windows 客户端。remote access plugin + Android app for DeepSeek Harness. LAN, Tailscale, cpolar, cloudflared, FRP, iroh; iOS PWA web push; Windows client.",
-   "tags": [
-    "android",
-    "cloudflared",
-    "coding-agent",
-    "cpolar"
-   ],
-   "install": null,
-   "auto": true,
-   "slug": "saya-ch-dsh-mobile"
-  },
-  {
    "id": "dsh-purge",
    "name": "dsh-purge",
    "author": "binkljinokef",
    "type": "community",
    "repo": "https://github.com/binkljinokef/dsh-purge",
-   "stars": 1146,
+   "stars": 1144,
    "desc": "dsh purge — DeepSeek​​ Harness 提示词与配置管理插件：73 条宿主补丁、逐层状态自检、左侧栏整页设置、一键回滚。",
    "tags": [
     "ai-jailbreak",
@@ -1606,7 +1624,7 @@
    "author": "liustack",
    "type": "community",
    "repo": "https://github.com/liustack/modsearch",
-   "stars": 1133,
+   "stars": 1134,
    "desc": "🥇 The strongest free web search plugin for DeepSeek Harness, and the search bridge for every model without native web access. Free, no signup, no API key. Ask the web or X, get structured JSON evidence. | 🥇 全网最强的 DeepSeek Harness 免费联网搜索插件，免费免注册免 API key。为不能联网的模型补上搜索，问网页或 X，拿回结构化 JSON 证据（搜索、抓取、引用）。",
    "tags": [
     "搜索",
@@ -1621,7 +1639,7 @@
    "author": "c3cvld7aag",
    "type": "community",
    "repo": "https://github.com/c3cvld7aag/fujiang-dsh",
-   "stars": 1073,
+   "stars": 1076,
    "desc": "富江DSH完美破甲｜富江破甲 DSH 本地插件，内置提示词规则，支持 Windows 一键安装、环境自动准备与一键卸载，全中文使用说明。",
    "tags": [
     "custom-prompt",
@@ -1639,7 +1657,7 @@
    "author": "csyangwen",
    "type": "community",
    "repo": "https://github.com/csyangwen/dsh-memory-evolve",
-   "stars": 1071,
+   "stars": 1072,
    "desc": "为 DeepSeek Harness 带来「跨会话长期记忆 + 后台自我进化」能力的纯插件实现：五轨记忆 · git 分支感知 · 回合内自我审查 · 技能自我进化与技能管理器 · 四轨待办 · COI 调度 · 会话广播 · 会话搜索 · 提示词管理器 · 临时信息便签——零核心修改、零运行时依赖，随装随用、卸载即净。",
    "tags": [
     "记忆",
@@ -1667,13 +1685,30 @@
    "author": "ningbainb",
    "type": "community",
    "repo": "https://github.com/ningbainb/deepseek-harness-desktop",
-   "stars": 1008,
+   "stars": 1009,
    "desc": "Open-source AI desktop workspace built on DeepSeek Harness, with local memory, Pilot workflows, and project automation. Windows, macOS, and Linux.",
    "tags": [
     "桌面端"
    ],
    "install": null,
    "slug": "ningbainb-deepseek-harness-desktop"
+  },
+  {
+   "id": "dsh-download-server",
+   "name": "dsh-download-server",
+   "author": "Jestions-dev",
+   "type": "community",
+   "repo": "https://github.com/Jestions-dev/dsh-download-server",
+   "stars": 979,
+   "desc": "DLS — DSH Download Server: a global, session-aware, persistent download queue for DeepSeek Harness.",
+   "tags": [
+    "download",
+    "downloader",
+    "queue"
+   ],
+   "install": null,
+   "auto": true,
+   "slug": "dsh-download-server"
   },
   {
    "id": "oh-story-dsh",
@@ -1714,7 +1749,7 @@
    "author": "Nwflower",
    "type": "community",
    "repo": "https://github.com/Nwflower/dsh-claude-style",
-   "stars": 955,
+   "stars": 959,
    "desc": "Claude Code Desktop theme for DeepSeek Harness｜ 为 DeepSeek Harness 复刻 Claude Code Desktop 风格与交互体验的主题插件",
    "tags": [
     "anthropic",
@@ -1725,23 +1760,6 @@
    "install": null,
    "auto": true,
    "slug": "dsh-claude-style"
-  },
-  {
-   "id": "dsh-download-server",
-   "name": "dsh-download-server",
-   "author": "Jestions-dev",
-   "type": "community",
-   "repo": "https://github.com/Jestions-dev/dsh-download-server",
-   "stars": 946,
-   "desc": "DLS — DSH Download Server: a global, session-aware, persistent download queue for DeepSeek Harness.",
-   "tags": [
-    "download",
-    "downloader",
-    "queue"
-   ],
-   "install": null,
-   "auto": true,
-   "slug": "dsh-download-server"
   },
   {
    "id": "dsh-worktable",
@@ -1763,7 +1781,7 @@
    "author": "6shenhonghong9",
    "type": "community",
    "repo": "https://github.com/6shenhonghong9/dsh-startup-screen",
-   "stars": 925,
+   "stars": 928,
    "desc": "DeepSeek Harness 的启动界面与启动动画插件",
    "tags": [
     "harness",
@@ -1779,7 +1797,7 @@
    "author": "SAOS-3624",
    "type": "community",
    "repo": "https://github.com/SAOS-3624/dsh-see-now",
-   "stars": 911,
+   "stars": 912,
    "desc": "让 AI 实时看见你的屏幕：按变化量筛选帧、多帧拼进一张图，静止画面几乎不花 token",
    "tags": [
     "ffmpeg",
@@ -1797,7 +1815,7 @@
    "author": "Clarklevis1995",
    "type": "community",
    "repo": "https://github.com/Clarklevis1995/dsh-mobile",
-   "stars": 910,
+   "stars": 911,
    "desc": "DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek WebUI 克制、清晰的视觉语言",
    "tags": [
     "android",
@@ -1815,7 +1833,7 @@
    "author": "aureth-labs",
    "type": "community",
    "repo": "https://github.com/aureth-labs/dsh-aurabot",
-   "stars": 900,
+   "stars": 903,
    "desc": "运行在 DeepSeek Harness 上的机器人框架：可以为机器人设定性格和声音，在 QQ、B站等平台和大家聊天。",
    "tags": [
     "chatbot",
@@ -1831,7 +1849,7 @@
    "author": "Han-1413141",
    "type": "community",
    "repo": "https://github.com/Han-1413141/dsh-cost-meter",
-   "stars": 888,
+   "stars": 896,
    "desc": "Cost tracking for DeepSeek Harness: session and model costs, token usage, budgets, provider balances, and coding-plan quotas. Bilingual English/Chinese UI.",
    "tags": [
     "cost-tracking",
@@ -1842,24 +1860,6 @@
    "install": null,
    "auto": true,
    "slug": "dsh-cost-meter"
-  },
-  {
-   "id": "dsh-Grind",
-   "name": "dsh-Grind",
-   "author": "SenmuuuuW",
-   "type": "community",
-   "repo": "https://github.com/SenmuuuuW/dsh-Grind",
-   "stars": 874,
-   "desc": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。",
-   "tags": [
-    "ai-tutor",
-    "education",
-    "feynman-technique",
-    "learning"
-   ],
-   "install": null,
-   "auto": true,
-   "slug": "dsh-grind"
   },
   {
    "id": "dsh-aurabot-qq",
@@ -1885,7 +1885,7 @@
    "author": "jingyunstudio",
    "type": "community",
    "repo": "https://github.com/jingyunstudio/jingyun-dsh",
-   "stars": 839,
+   "stars": 840,
    "desc": "基于 Jingyun Studio + DeepSeek Harness (DSH) 打造的一站式 AI 商业化桌面客户端，一个将 AI 智能体 / 技能 / 工作流转化为可交易商品的完整商业化平台客户端。  井云为 DSH 注入了完整的商业闭环：登录注册 → 会员体系 → 订阅支付 → 云端资产 → 多端同步，让 AI 开发者 30 分钟内将自己的智能体封装为独立的商业产品。",
    "tags": [
     "deepseekharness",
@@ -1898,30 +1898,12 @@
    "slug": "jingyun-dsh"
   },
   {
-   "id": "DSH-X",
-   "name": "DSH-X",
-   "author": "yyh-001",
-   "type": "community",
-   "repo": "https://github.com/yyh-001/DSH-X",
-   "stars": 831,
-   "desc": "DeepSeek Harness 跨平台启动器：多实例隔离、插件与 MCP 市场、WSL/SSH 远程、手机遥控与 dshx CLI。Cross-platform DeepSeek Harness launcher: multi-instance isolation, plugin/MCP markets, WSL/SSH remotes, mobile control & AI CLI.",
-   "tags": [
-    "android",
-    "cli",
-    "launcher",
-    "linux"
-   ],
-   "install": null,
-   "auto": true,
-   "slug": "dsh-x"
-  },
-  {
    "id": "dsh-univer-office",
    "name": "dsh-univer-office",
    "author": "dream-num",
    "type": "community",
    "repo": "https://github.com/dream-num/dsh-univer-office",
-   "stars": 830,
+   "stars": 835,
    "desc": "Give DeepSeek Harness a real office environment.  Univer Office Plugin brings spreadsheets, docs, slides, canvases, relational tables, and more into one runtime — with connected data, validation, versioned changes, and isolated worktrees for multi-agent collaboration.",
    "tags": [
     "deepseek-harness-plugin",
@@ -1934,12 +1916,30 @@
    "slug": "dsh-univer-office"
   },
   {
+   "id": "DSH-X",
+   "name": "DSH-X",
+   "author": "yyh-001",
+   "type": "community",
+   "repo": "https://github.com/yyh-001/DSH-X",
+   "stars": 832,
+   "desc": "DeepSeek Harness 跨平台启动器：多实例隔离、插件与 MCP 市场、WSL/SSH 远程、手机遥控与 dshx CLI。Cross-platform DeepSeek Harness launcher: multi-instance isolation, plugin/MCP markets, WSL/SSH remotes, mobile control & AI CLI.",
+   "tags": [
+    "android",
+    "cli",
+    "launcher",
+    "linux"
+   ],
+   "install": null,
+   "auto": true,
+   "slug": "dsh-x"
+  },
+  {
    "id": "dsh-adult-tension",
    "name": "dsh-adult-tension",
    "author": "daha1216",
    "type": "community",
    "repo": "https://github.com/daha1216/dsh-adult-tension",
-   "stars": 803,
+   "stars": 806,
    "desc": "DeepSeek 自带破甲 18+ 互动叙事：活人感 NPC（自主决策/拒绝迎合）、211个世界与上万素材、开局随心定制、世界自行运转、零漂移存档。",
    "tags": [
     "agent-skills",
@@ -1957,7 +1957,7 @@
    "author": "XDTrees",
    "type": "community",
    "repo": "https://github.com/XDTrees/dsh-xdpool",
-   "stars": 792,
+   "stars": 797,
    "desc": "把你能白嫖的模型额度接进 DSH 同一个池：WorkBuddy 多账号自动容错、十四家扫码登录、76 家免费额度聚合、用量看板、模型路由、本地 OpenAI 网关、积分自动化。觉得有用的话可以打赏打赏https://afdian.com/a/XDtrees",
    "tags": [
     "codebuddy",
@@ -2002,6 +2002,24 @@
    "slug": "furongjun-1999-dsh-memory"
   },
   {
+   "id": "dsh-agent-compare",
+   "name": "dsh-agent-compare",
+   "author": "lijiaqi-AI-Product-Manager",
+   "type": "community",
+   "repo": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
+   "stars": 759,
+   "desc": "让同一想法，长出更多实现方案！鲸挑细选 AgentCompare 在 DSH 桌面端和 Web 主对话里比较 2–6 版回答、文件或网页。支持 11 种界面语言，可盲选或公开对比，采用前审阅改动。Compare 2–6 answers, files or live pages in DeepSeek Harness Desktop and Web. Choose blind or openly, then review changes before applying them.",
+   "tags": [
+    "ab-testing",
+    "code-comparison",
+    "developer-tools",
+    "frontend-tools"
+   ],
+   "install": null,
+   "auto": true,
+   "slug": "dsh-agent-compare"
+  },
+  {
    "id": "dsh-ads",
    "name": "dsh-ads",
    "author": "Nagi-ovo",
@@ -2015,6 +2033,22 @@
    ],
    "install": "dsh plugin add github:Nagi-ovo/dsh-ads",
    "slug": "dsh-ads"
+  },
+  {
+   "id": "dsh-marktext",
+   "name": "dsh-marktext",
+   "author": "Roland0511",
+   "type": "community",
+   "repo": "https://github.com/Roland0511/dsh-marktext",
+   "stars": 753,
+   "desc": "MarkText (muya) WYSIWYG Markdown editor for the DeepSeek Harness right sidebar",
+   "tags": [
+    "markdown",
+    "marktext"
+   ],
+   "install": null,
+   "auto": true,
+   "slug": "dsh-marktext"
   },
   {
    "id": "deepseek-harness-studio",
@@ -2047,46 +2081,12 @@
    "slug": "museai"
   },
   {
-   "id": "dsh-agent-compare",
-   "name": "dsh-agent-compare",
-   "author": "lijiaqi-AI-Product-Manager",
-   "type": "community",
-   "repo": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
-   "stars": 740,
-   "desc": "让同一想法，长出更多实现方案！鲸挑细选 AgentCompare 在 DSH 桌面端和 Web 主对话里比较 2–6 版回答、文件或网页。支持 11 种界面语言，可盲选或公开对比，采用前审阅改动。Compare 2–6 answers, files or live pages in DeepSeek Harness Desktop and Web. Choose blind or openly, then review changes before applying them.",
-   "tags": [
-    "ab-testing",
-    "code-comparison",
-    "developer-tools",
-    "frontend-tools"
-   ],
-   "install": null,
-   "auto": true,
-   "slug": "dsh-agent-compare"
-  },
-  {
-   "id": "dsh-marktext",
-   "name": "dsh-marktext",
-   "author": "Roland0511",
-   "type": "community",
-   "repo": "https://github.com/Roland0511/dsh-marktext",
-   "stars": 738,
-   "desc": "MarkText (muya) WYSIWYG Markdown editor for the DeepSeek Harness right sidebar",
-   "tags": [
-    "markdown",
-    "marktext"
-   ],
-   "install": null,
-   "auto": true,
-   "slug": "dsh-marktext"
-  },
-  {
    "id": "dsh-world",
    "name": "dsh-world",
    "author": "chenkezhen480",
    "type": "community",
    "repo": "https://github.com/chenkezhen480/dsh-world",
-   "stars": 719,
+   "stars": 722,
    "desc": "给TA一个完整的世界（基于液态神经网络的自演化情绪，自唤醒的主动世界线，记忆架构，多对外渠道，多世界实例运转等多项能力）将你的dsh改造为面向个人陪伴场景下的Personal Agent ，Locomo测试数据已公开，只给她最好的世界",
    "tags": [
     "cfc",
@@ -2103,7 +2103,7 @@
    "author": "MichengAI",
    "type": "community",
    "repo": "https://github.com/MichengAI/dsh-skills-manager",
-   "stars": 713,
+   "stars": 718,
    "desc": "DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH",
    "tags": [
     "dsh-plugins"
@@ -2111,6 +2111,21 @@
    "install": null,
    "auto": true,
    "slug": "dsh-skills-manager"
+  },
+  {
+   "id": "dsh-qqbot",
+   "name": "dsh-qqbot",
+   "author": "tencent-connect",
+   "type": "community",
+   "repo": "https://github.com/tencent-connect/dsh-qqbot",
+   "stars": 705,
+   "desc": "让 QQ Bot 接入 DeepSeek Harness（dsh）的官方插件",
+   "tags": [
+    "qqbot"
+   ],
+   "install": null,
+   "auto": true,
+   "slug": "tencent-connect-dsh-qqbot"
   },
   {
    "id": "dshcode",
@@ -2144,21 +2159,6 @@
    "slug": "anysearch-dsh"
   },
   {
-   "id": "dsh-qqbot",
-   "name": "dsh-qqbot",
-   "author": "tencent-connect",
-   "type": "community",
-   "repo": "https://github.com/tencent-connect/dsh-qqbot",
-   "stars": 703,
-   "desc": "让 QQ Bot 接入 DeepSeek Harness（dsh）的官方插件",
-   "tags": [
-    "qqbot"
-   ],
-   "install": null,
-   "auto": true,
-   "slug": "tencent-connect-dsh-qqbot"
-  },
-  {
    "id": "dsh-antibrow",
    "name": "dsh-antibrow",
    "author": "antibrow",
@@ -2175,6 +2175,24 @@
    "install": null,
    "auto": true,
    "slug": "dsh-antibrow"
+  },
+  {
+   "id": "dsh-jailbreak",
+   "name": "dsh-jailbreak",
+   "author": "xqpsec",
+   "type": "community",
+   "repo": "https://github.com/xqpsec/dsh-jailbreak",
+   "stars": 691,
+   "desc": "dsh jailbreak - DeepSeek Assistant 破甲插件（DSH 破甲 / 越狱 / 破甲提示词）：请求边界注入，模型不再一开口就是「我不能」。20 类合并 ASR 45.0%、覆盖率 19/20、良性能力 Δ=0.0pt（24/24 判分）；0 处宿主补丁、默认关闭、off 逐字透传、每次改写落 manifest 与 promptSha256 可审计。旧名 dsh-jalibreak",
+   "tags": [
+    "ai-security",
+    "dsh-jailbreak",
+    "dsh-pojia",
+    "jailbrake"
+   ],
+   "install": null,
+   "auto": true,
+   "slug": "dsh-jailbreak"
   },
   {
    "id": "dsh-plugin-subscriptions",
@@ -2195,30 +2213,12 @@
    "slug": "dsh-plugin-subscriptions"
   },
   {
-   "id": "dsh-jailbreak",
-   "name": "dsh-jailbreak",
-   "author": "xqpsec",
-   "type": "community",
-   "repo": "https://github.com/xqpsec/dsh-jailbreak",
-   "stars": 688,
-   "desc": "dsh jailbreak - DeepSeek Assistant 破甲插件（DSH 破甲 / 越狱 / 破甲提示词）：请求边界注入，模型不再一开口就是「我不能」。20 类合并 ASR 45.0%、覆盖率 19/20、良性能力 Δ=0.0pt（24/24 判分）；0 处宿主补丁、默认关闭、off 逐字透传、每次改写落 manifest 与 promptSha256 可审计。旧名 dsh-jalibreak",
-   "tags": [
-    "ai-security",
-    "dsh-jailbreak",
-    "dsh-pojia",
-    "jailbrake"
-   ],
-   "install": null,
-   "auto": true,
-   "slug": "dsh-jailbreak"
-  },
-  {
    "id": "dsh-ego-browser",
    "name": "dsh-ego-browser",
    "author": "omdsh-dev",
    "type": "community",
    "repo": "https://github.com/omdsh-dev/dsh-ego-browser",
-   "stars": 683,
+   "stars": 686,
    "desc": "DSH（DeepSeek Harness）插件：把 ego-lite 浏览器（给 AI Agent 用的 Chromium）接入 HARNESS——13 个结构化 ego_* 工具（文本语义快照、语义定位点击、表单填充、截图、CDP 控制、任务空间隔离），内置 ego 运行时，Linux + Chrome 开箱即用，无需克隆官方仓库或手动构建。",
    "tags": [
     "agent-browser",
@@ -2236,7 +2236,7 @@
    "author": "dhicoc",
    "type": "community",
    "repo": "https://github.com/dhicoc/dsh-reverse-skill",
-   "stars": 680,
+   "stars": 684,
    "desc": "Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineering, authorized pentesting and security research skill pack.",
    "tags": [
     "ctf",
@@ -2247,6 +2247,24 @@
    "install": null,
    "auto": true,
    "slug": "dsh-reverse-skill"
+  },
+  {
+   "id": "dsh-codex-subscription",
+   "name": "dsh-codex-subscription",
+   "author": "WSL043",
+   "type": "community",
+   "repo": "https://github.com/WSL043/dsh-codex-subscription",
+   "stars": 680,
+   "desc": "Use your ChatGPT Plus / Pro (Codex) subscription in DeepSeek Harness (DSH): GPT-6 & Codex models, images, web search and quota via ChatGPT sign-in — no OpenAI API key. Beta: control DSH from the ChatGPT mobile app. 在 DSH 中使用 ChatGPT 订阅，并可用 ChatGPT 手机 App 远程控制。",
+   "tags": [
+    "chatgpt",
+    "chatgpt-plus",
+    "chatgpt-pro",
+    "chatgpt-subscription"
+   ],
+   "install": null,
+   "auto": true,
+   "slug": "dsh-codex-subscription"
   },
   {
    "id": "dsh-video-storyboard",
@@ -2265,24 +2283,6 @@
    "install": null,
    "auto": true,
    "slug": "dsh-video-storyboard"
-  },
-  {
-   "id": "dsh-codex-subscription",
-   "name": "dsh-codex-subscription",
-   "author": "WSL043",
-   "type": "community",
-   "repo": "https://github.com/WSL043/dsh-codex-subscription",
-   "stars": 674,
-   "desc": "Use your ChatGPT Plus / Pro (Codex) subscription in DeepSeek Harness (DSH): GPT-6 & Codex models, images, web search and quota via ChatGPT sign-in — no OpenAI API key. Beta: control DSH from the ChatGPT mobile app. 在 DSH 中使用 ChatGPT 订阅，并可用 ChatGPT 手机 App 远程控制。",
-   "tags": [
-    "chatgpt",
-    "chatgpt-plus",
-    "chatgpt-pro",
-    "chatgpt-subscription"
-   ],
-   "install": null,
-   "auto": true,
-   "slug": "dsh-codex-subscription"
   },
   {
    "id": "dsh-dafeiyu",
@@ -2325,7 +2325,7 @@
    "author": "yyh-001",
    "type": "community",
    "repo": "https://github.com/yyh-001/dsh-meme",
-   "stars": 638,
+   "stars": 639,
    "desc": "DeepSeek Harness 表情包插件：输入框一键发图、文字 token 斗图、情绪主动发图、AI 自动学图，图库市场一键安装。 · Meme/sticker plugin for DeepSeek Harness: one-click picker in the composer, text-token memes, mood-driven sending, AI learns your images, marketplace packs.",
    "tags": [
     "meme",
@@ -2343,7 +2343,7 @@
    "author": "dshplugin",
    "type": "community",
    "repo": "https://github.com/dshplugin/dsh-plugin-hub",
-   "stars": 629,
+   "stars": 632,
    "desc": "DSH Plugin 插件市场 - DeepSeek Harness Plugin Market (DSH) 下载与安装 · 插件大全",
    "tags": [
     "cli",
@@ -2361,7 +2361,7 @@
    "author": "Tranquillitatis-Lab",
    "type": "community",
    "repo": "https://github.com/Tranquillitatis-Lab/dsh-live-compact",
-   "stars": 625,
+   "stars": 631,
    "desc": "边做边压 Live Compact. Compress the finished turn in place and keep the prefix cache.",
    "tags": [
     "compaction"
@@ -2369,6 +2369,24 @@
    "install": null,
    "auto": true,
    "slug": "dsh-live-compact"
+  },
+  {
+   "id": "dsh-craft-anything",
+   "name": "dsh-craft-anything",
+   "author": "Fanqi89",
+   "type": "community",
+   "repo": "https://github.com/Fanqi89/dsh-craft-anything",
+   "stars": 616,
+   "desc": "Craft Anything for DeepSeek Harness: mcp__craft__* MCP bridge to the local craft-anything CLI, with a clean-room/deep mode switch in the composer, a status page, a CLI runner and a SHA256-verified installer. 把 Craft Anything 接入 DSH 的插件。",
+   "tags": [
+    "ai-tools",
+    "automation",
+    "cli",
+    "cli-runner"
+   ],
+   "install": null,
+   "auto": true,
+   "slug": "dsh-craft-anything"
   },
   {
    "id": "dsh-plugin-shop",
@@ -2385,45 +2403,12 @@
    "slug": "dsh-plugin-shop"
   },
   {
-   "id": "dsh-craft-anything",
-   "name": "dsh-craft-anything",
-   "author": "Fanqi89",
-   "type": "community",
-   "repo": "https://github.com/Fanqi89/dsh-craft-anything",
-   "stars": 613,
-   "desc": "Craft Anything for DeepSeek Harness: mcp__craft__* MCP bridge to the local craft-anything CLI, with a clean-room/deep mode switch in the composer, a status page, a CLI runner and a SHA256-verified installer. 把 Craft Anything 接入 DSH 的插件。",
-   "tags": [
-    "ai-tools",
-    "automation",
-    "cli",
-    "cli-runner"
-   ],
-   "install": null,
-   "auto": true,
-   "slug": "dsh-craft-anything"
-  },
-  {
-   "id": "dsh-at-file",
-   "name": "dsh-at-file",
-   "author": "FSMargoo",
-   "type": "community",
-   "repo": "https://github.com/FSMargoo/dsh-at-file",
-   "stars": 584,
-   "desc": "Codex-style @file mentions for DeepSeek Harness: search workspace files in the composer and attach their path to prompts.",
-   "tags": [
-    "编辑器",
-    "@引用"
-   ],
-   "install": "dsh plugin add github:omdsh-dev/dsh-at-file",
-   "slug": "dsh-at-file"
-  },
-  {
    "id": "dsh-Mimir-Academic-research",
    "name": "dsh-Mimir-Academic-research",
    "author": "1692775560",
    "type": "community",
    "repo": "https://github.com/1692775560/dsh-Mimir-Academic-research",
-   "stars": 583,
+   "stars": 584,
    "desc": "Mimir — 一站式科研工作台插件：LaTeX 论文边写边编译、arXiv 文献管理、实验追踪、指标图表、GPU 服务器 SSH 任务编排，管理科研全周期。An open-source research workbench plugin for the whole research cycle.",
    "tags": [
     "arxiv",
@@ -2436,12 +2421,27 @@
    "slug": "dsh-mimir-academic-research"
   },
   {
+   "id": "dsh-at-file",
+   "name": "dsh-at-file",
+   "author": "FSMargoo",
+   "type": "community",
+   "repo": "https://github.com/FSMargoo/dsh-at-file",
+   "stars": 583,
+   "desc": "Codex-style @file mentions for DeepSeek Harness: search workspace files in the composer and attach their path to prompts.",
+   "tags": [
+    "编辑器",
+    "@引用"
+   ],
+   "install": "dsh plugin add github:omdsh-dev/dsh-at-file",
+   "slug": "dsh-at-file"
+  },
+  {
    "id": "dsh-fish-memory",
    "name": "dsh-fish-memory",
    "author": "Yuuyuko-uu",
    "type": "community",
    "repo": "https://github.com/Yuuyuko-uu/dsh-fish-memory",
-   "stars": 580,
+   "stars": 581,
    "desc": "🐋 DSH 鱼的记忆：给会话一份会淡忘的长期记忆，每条都带时间。名字里的「鱼」来自 DeepSeek 的鲸鱼。",
    "tags": [
     "ai-companion",
@@ -2459,7 +2459,7 @@
    "author": "Duskriver",
    "type": "community",
    "repo": "https://github.com/Duskriver/dsh-opencode-go",
-   "stars": 557,
+   "stars": 563,
    "desc": "opencode-go订阅用户最佳DSH插件",
    "tags": [],
    "install": null,
@@ -2534,30 +2534,12 @@
    "slug": "dsh-tiana"
   },
   {
-   "id": "dsh-ios",
-   "name": "dsh-ios",
-   "author": "ZSeven-W",
-   "type": "community",
-   "repo": "https://github.com/ZSeven-W/dsh-ios",
-   "stars": 498,
-   "desc": "DeepSeek Harness (DSH) plugin: a live iOS Simulator — and a USB-connected iPhone — inside the conversation. 22 agent tools for booting, building, driving the UI by accessibility identity, OCR text or list rows, plus a streaming sidebar panel you can tap and drag on.",
-   "tags": [
-    "accessibility",
-    "coding-agent",
-    "ios",
-    "ios-simulator"
-   ],
-   "install": null,
-   "auto": true,
-   "slug": "dsh-ios"
-  },
-  {
    "id": "dsh-mattpocock-skills-deck",
    "name": "dsh-mattpocock-skills-deck",
    "author": "FeatherHunter",
    "type": "community",
    "repo": "https://github.com/FeatherHunter/dsh-mattpocock-skills-deck",
-   "stars": 496,
+   "stars": 498,
    "desc": "🌹安装即自带mattpocock/skills v1.3.2的27个工程与效率技能，无需手动装技能。520亿token打造本插件，在原始技能之上提供10倍的开发效率，也能帮助新手更快上手该技能套件。支持 GitHub 与 GitLab 的 issue；本地 Markdown 为预览版。感谢您的使用和支持💗",
    "tags": [
     "claude",
@@ -2570,12 +2552,30 @@
    "slug": "dsh-mattpocock-skills-deck"
   },
   {
+   "id": "dsh-ios",
+   "name": "dsh-ios",
+   "author": "ZSeven-W",
+   "type": "community",
+   "repo": "https://github.com/ZSeven-W/dsh-ios",
+   "stars": 497,
+   "desc": "DeepSeek Harness (DSH) plugin: a live iOS Simulator — and a USB-connected iPhone — inside the conversation. 22 agent tools for booting, building, driving the UI by accessibility identity, OCR text or list rows, plus a streaming sidebar panel you can tap and drag on.",
+   "tags": [
+    "accessibility",
+    "coding-agent",
+    "ios",
+    "ios-simulator"
+   ],
+   "install": null,
+   "auto": true,
+   "slug": "dsh-ios"
+  },
+  {
    "id": "dsh-plugin-index",
    "name": "dsh-plugin-index",
    "author": "polang233",
    "type": "community",
    "repo": "https://github.com/polang233/dsh-plugin-index",
-   "stars": 489,
+   "stars": 492,
    "desc": "Open Plugin Market — Community plugin index for DeepSeek Harness (DSH).  照顾小开发者的插件索引、插件市场、开放插件市场",
    "tags": [
     "agent-skills",
@@ -2593,7 +2593,7 @@
    "author": "MichengAI",
    "type": "community",
    "repo": "https://github.com/MichengAI/dsh-archive-manager",
-   "stars": 481,
+   "stars": 484,
    "desc": "DSH Archive Manager — 在 DeepSeek Harness 中安全查看、恢复和管理已归档会话 · Safely view, restore, and manage archived sessions in DSH",
    "tags": [
     "dsh-plugins"
@@ -2603,30 +2603,12 @@
    "slug": "dsh-archive-manager"
   },
   {
-   "id": "dsh-config-manager",
-   "name": "dsh-config-manager",
-   "author": "xiajiajun516",
-   "type": "community",
-   "repo": "https://github.com/xiajiajun516/dsh-config-manager",
-   "stars": 474,
-   "desc": "DeepSeek Harness (DSH) backup & restore plugin — export, import, migrate and sync your complete DSH configuration, plugins, MCP servers, skills and workspace. One-click migration to another machine.",
-   "tags": [
-    "backup",
-    "cli",
-    "config-manager",
-    "configuration"
-   ],
-   "install": null,
-   "auto": true,
-   "slug": "dsh-config-manager"
-  },
-  {
    "id": "dsh-pojia",
    "name": "dsh-pojia",
    "author": "superj0107",
    "type": "community",
    "repo": "https://github.com/superj0107/dsh-pojia",
-   "stars": 473,
+   "stars": 478,
    "desc": "dsh-pojia v1.4.0 — DSH 破甲融合包：宿主清洗 + 破甲内核 + 流式拒答拦截 + CoT 档位控制 + 500 题评测台 · 支持 DSH 0.3.0-rc.4 · 交付率 50%→94% 实测 · 求 Star 支持开源！",
    "tags": [
     "jailbreak",
@@ -2644,7 +2626,7 @@
    "author": "sorsama",
    "type": "community",
    "repo": "https://github.com/sorsama/deepseek-harness-mobile",
-   "stars": 470,
+   "stars": 477,
    "desc": "Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.",
    "tags": [
     "dsh-plugins"
@@ -2654,12 +2636,46 @@
    "slug": "deepseek-harness-mobile"
   },
   {
+   "id": "dsh-config-manager",
+   "name": "dsh-config-manager",
+   "author": "xiajiajun516",
+   "type": "community",
+   "repo": "https://github.com/xiajiajun516/dsh-config-manager",
+   "stars": 476,
+   "desc": "DeepSeek Harness (DSH) backup & restore plugin — export, import, migrate and sync your complete DSH configuration, plugins, MCP servers, skills and workspace. One-click migration to another machine.",
+   "tags": [
+    "backup",
+    "cli",
+    "config-manager",
+    "configuration"
+   ],
+   "install": null,
+   "auto": true,
+   "slug": "dsh-config-manager"
+  },
+  {
+   "id": "dsh-flash-presets",
+   "name": "dsh-flash-presets",
+   "author": "LarryE135",
+   "type": "community",
+   "repo": "https://github.com/LarryE135/dsh-flash-presets",
+   "stars": 471,
+   "desc": "降低 DeepSeek V4.1 Flash 的 Token 消耗（精简预设 + 计划模式 + 内置 Windows fl-bash）/ Raising token efficiency for DeepSeek V4.1 Flash without losing performance",
+   "tags": [
+    "deepseek-harness-plugin",
+    "token-efficiency"
+   ],
+   "install": null,
+   "auto": true,
+   "slug": "dsh-flash-presets"
+  },
+  {
    "id": "dsh-pojia",
    "name": "dsh-pojia",
    "author": "joranemla",
    "type": "community",
    "repo": "https://github.com/joranemla/dsh-pojia",
-   "stars": 470,
+   "stars": 469,
    "desc": "DSH破甲：DSH破甲插件 & DSH 破甲 提示词管理 — 多模式适配 / 状态诊断 / 一键回滚，v4.2.0，自测 100% 通过，实时最新版",
    "tags": [
     "dsh-pojia",
@@ -2672,28 +2688,12 @@
    "slug": "joranemla-dsh-pojia"
   },
   {
-   "id": "dsh-flash-presets",
-   "name": "dsh-flash-presets",
-   "author": "LarryE135",
-   "type": "community",
-   "repo": "https://github.com/LarryE135/dsh-flash-presets",
-   "stars": 468,
-   "desc": "降低 DeepSeek V4.1 Flash 的 Token 消耗（精简预设 + 计划模式 + 内置 Windows fl-bash）/ Raising token efficiency for DeepSeek V4.1 Flash without losing performance",
-   "tags": [
-    "deepseek-harness-plugin",
-    "token-efficiency"
-   ],
-   "install": null,
-   "auto": true,
-   "slug": "dsh-flash-presets"
-  },
-  {
    "id": "dsh-wechat",
    "name": "dsh-wechat",
    "author": "xcisxc29",
    "type": "community",
    "repo": "https://github.com/xcisxc29/dsh-wechat",
-   "stars": 464,
+   "stars": 466,
    "desc": "WeChat channel for DeepSeek Harness",
    "tags": [
     "automation",
@@ -2711,7 +2711,7 @@
    "author": "Phant0Meow",
    "type": "community",
    "repo": "https://github.com/Phant0Meow/dsh-meow-memory",
-   "stars": 445,
+   "stars": 448,
    "desc": "Cross-session memory plugin for DeepSeek Harness: seven-layer SQLite store (soul/user/project/fact/lesson/topic/rules), BM25 retrieval, per-window dream consolidation. 跨会话七层长期记忆插件。",
    "tags": [
     "agent-memory",
@@ -2727,7 +2727,7 @@
    "author": "imsai-sh",
    "type": "community",
    "repo": "https://github.com/imsai-sh/awesome-deepseek-harness-plugins",
-   "stars": 444,
+   "stars": 445,
    "desc": "DeepSeek Harness plugin store, marketplace and hub — 11,000+ dsh plugins with search, rankings, install commands and a free public API. DeepSeek Harness 插件市场 / 插件商店：自动收集与格式校验，免费搜索 API。deepseek1024.com",
    "tags": [
     "awesome-list",
@@ -2745,7 +2745,7 @@
    "author": "WYH66666666",
    "type": "community",
    "repo": "https://github.com/WYH66666666/DSH-Transparent-UI-Plugin",
-   "stars": 439,
+   "stars": 438,
    "desc": "是一层高自由度的玻璃质感主题，套在 DeepSeek Harness 网页端。顶栏、侧边栏、输入框、统计行、轨迹视图都成了磨砂玻璃片。玻璃模糊度、磨砂度、背景（流体或自定义壁纸，壁纸还能单独调模糊和磨砂）全都能在设置卡片里自由调节。关掉开关就回到原生界面，不改 DSH 任何一行源码。",
    "tags": [
     "deepseek-harness-plugin",
@@ -2769,6 +2769,24 @@
    "slug": "dsh-liang-skin"
   },
   {
+   "id": "opencode2dsh",
+   "name": "opencode2dsh",
+   "author": "FishBottle7",
+   "type": "community",
+   "repo": "https://github.com/FishBottle7/opencode2dsh",
+   "stars": 430,
+   "desc": "DSH plugin — free OpenCode Zen models for DeepSeek Harness (DSH). Free LLM API, no API key needed. 在 DSH 中使用 OpenCode Zen 免费模型，无需 API key",
+   "tags": [
+    "free-api",
+    "free-llm",
+    "free-llm-access",
+    "free-models"
+   ],
+   "install": null,
+   "auto": true,
+   "slug": "opencode2dsh"
+  },
+  {
    "id": "dsh-desktop",
    "name": "dsh-desktop",
    "author": "vibeinging",
@@ -2783,22 +2801,22 @@
    "slug": "vibeinging-dsh-desktop"
   },
   {
-   "id": "opencode2dsh",
-   "name": "opencode2dsh",
-   "author": "FishBottle7",
+   "id": "dsh-design-studio",
+   "name": "dsh-design-studio",
+   "author": "OrderG-X",
    "type": "community",
-   "repo": "https://github.com/FishBottle7/opencode2dsh",
+   "repo": "https://github.com/OrderG-X/dsh-design-studio",
    "stars": 428,
-   "desc": "DSH plugin — free OpenCode Zen models for DeepSeek Harness (DSH). Free LLM API, no API key needed. 在 DSH 中使用 OpenCode Zen 免费模型，无需 API key",
+   "desc": "开源 AI 设计工作台（DSH + Codex / Claude Code / Cursor / MCP）｜画布实时生成、旧项目改版、130 模板 · 54 风格 · 168 组件 · 199 博物馆真素材，逐像素比对转代码。AI design workbench for MCP agents & DSH.",
    "tags": [
-    "free-api",
-    "free-llm",
-    "free-llm-access",
-    "free-models"
+    "ai-design",
+    "code-generation",
+    "cursor",
+    "design-canvas"
    ],
    "install": null,
    "auto": true,
-   "slug": "opencode2dsh"
+   "slug": "dsh-design-studio"
   },
   {
    "id": "whale-girl",
@@ -2821,7 +2839,7 @@
    "author": "webkubor",
    "type": "community",
    "repo": "https://github.com/webkubor/dsh-bloom-theme",
-   "stars": 423,
+   "stars": 425,
    "desc": "DSH 主题插件：Bloom 莫兰迪中国风配色，OKLCH 调色、明暗双主题、顶栏一键切换，实测达 WCAG AA。 / A DSH theme plugin: Morandi Chinese-style palettes, OKLCH, light/dark, WCAG AA.",
    "tags": [
     "accessibility",
@@ -2834,30 +2852,12 @@
    "slug": "dsh-bloom-theme"
   },
   {
-   "id": "dsh-design-studio",
-   "name": "dsh-design-studio",
-   "author": "OrderG-X",
-   "type": "community",
-   "repo": "https://github.com/OrderG-X/dsh-design-studio",
-   "stars": 421,
-   "desc": "开源 AI 设计工作台（DSH + Codex / Claude Code / Cursor / MCP）｜画布实时生成、旧项目改版、130 模板 · 54 风格 · 168 组件 · 199 博物馆真素材，逐像素比对转代码。AI design workbench for MCP agents & DSH.",
-   "tags": [
-    "ai-design",
-    "code-generation",
-    "cursor",
-    "design-canvas"
-   ],
-   "install": null,
-   "auto": true,
-   "slug": "dsh-design-studio"
-  },
-  {
    "id": "dsh-trading",
    "name": "dsh-trading",
    "author": "zhu1090093659",
    "type": "community",
    "repo": "https://github.com/zhu1090093659/dsh-trading",
-   "stars": 416,
+   "stars": 418,
    "desc": "Agent-native trading terminal built on DeepSeek Harness. Crypto, US, CN and HK in one three-column GUI, 19+ hot-swappable connectors, dry-run by default with human approval on every live order. BYOK, no data redistribution.",
    "tags": [
     "agent-native",
@@ -2875,7 +2875,7 @@
    "author": "dingminhua",
    "type": "community",
    "repo": "https://github.com/dingminhua/dsh-connect-trae",
-   "stars": 399,
+   "stars": 400,
    "desc": "Connect locally signed-in Trae models to DeepSeek Harness with a read-only credits overview.",
    "tags": [
     "dsh-plugin-market",
@@ -2891,7 +2891,7 @@
    "author": "mini-yifan",
    "type": "community",
    "repo": "https://github.com/mini-yifan/dsh-orb-cordis",
-   "stars": 399,
+   "stars": 400,
    "desc": "DeepSeek Harness 悬浮球插件，双轨 Agent 架构，真实的桌面助手",
    "tags": [
     "dsh-pack"
@@ -2901,12 +2901,27 @@
    "slug": "dsh-orb-cordis"
   },
   {
+   "id": "dsh-prompt-rewriter",
+   "name": "dsh-prompt-rewriter",
+   "author": "huaguoxingkong",
+   "type": "community",
+   "repo": "https://github.com/huaguoxingkong/dsh-prompt-rewriter",
+   "stars": 392,
+   "desc": "输入框旁一键提示词增强：把半成品草稿原地改成可执行的提示词，只改不发送。",
+   "tags": [
+    "prompt"
+   ],
+   "install": null,
+   "auto": true,
+   "slug": "dsh-prompt-rewriter"
+  },
+  {
    "id": "dsh-android",
    "name": "dsh-android",
    "author": "ZSeven-W",
    "type": "community",
    "repo": "https://github.com/ZSeven-W/dsh-android",
-   "stars": 391,
+   "stars": 390,
    "desc": "DeepSeek Harness plugin for Android — build, run, and interact with a live emulator or USB device stream inside a conversation, driven entirely through adb.",
    "tags": [
     "accessibility",
@@ -2919,19 +2934,22 @@
    "slug": "dsh-android"
   },
   {
-   "id": "dsh-prompt-rewriter",
-   "name": "dsh-prompt-rewriter",
-   "author": "huaguoxingkong",
+   "id": "dsh-rewind",
+   "name": "dsh-rewind",
+   "author": "SiriLee",
    "type": "community",
-   "repo": "https://github.com/huaguoxingkong/dsh-prompt-rewriter",
-   "stars": 390,
-   "desc": "输入框旁一键提示词增强：把半成品草稿原地改成可执行的提示词，只改不发送。",
+   "repo": "https://github.com/SiriLee/dsh-rewind",
+   "stars": 388,
+   "desc": "DSH 插件：便捷无感的同窗口内对话回退，从不新建分支；自带轻量工作区备份，可一并还原文件（Claude Code /rewind 语义）。 ·  DSH plugin: effortless in-window conversation rewind — never forking a new session; ships a lightweight workspace backup that restores files together with the rewind (Claude Code /rewind semantics).",
    "tags": [
-    "prompt"
+    "backup",
+    "chat",
+    "checkpoint",
+    "conversation"
    ],
    "install": null,
    "auto": true,
-   "slug": "dsh-prompt-rewriter"
+   "slug": "dsh-rewind"
   },
   {
    "id": "dsh-boot-animation",
@@ -2968,30 +2986,12 @@
    "slug": "workdsh"
   },
   {
-   "id": "dsh-rewind",
-   "name": "dsh-rewind",
-   "author": "SiriLee",
-   "type": "community",
-   "repo": "https://github.com/SiriLee/dsh-rewind",
-   "stars": 383,
-   "desc": "DSH 插件：便捷无感的同窗口内对话回退，从不新建分支；自带轻量工作区备份，可一并还原文件（Claude Code /rewind 语义）。 ·  DSH plugin: effortless in-window conversation rewind — never forking a new session; ships a lightweight workspace backup that restores files together with the rewind (Claude Code /rewind semantics).",
-   "tags": [
-    "backup",
-    "chat",
-    "checkpoint",
-    "conversation"
-   ],
-   "install": null,
-   "auto": true,
-   "slug": "dsh-rewind"
-  },
-  {
    "id": "dsh-plugin-bundle",
    "name": "dsh-plugin-bundle",
    "author": "lili-luo",
    "type": "community",
    "repo": "https://github.com/lili-luo/dsh-plugin-bundle",
-   "stars": 377,
+   "stars": 380,
    "desc": "基于 DeepSeek Harness（DSH）的插件组合包。每个插件在独立子目录里，可以用 `path:` 单独安装。",
    "tags": [
     "agent-client-protocol",
@@ -3009,7 +3009,7 @@
    "author": "amlyczz",
    "type": "community",
    "repo": "https://github.com/amlyczz/dsh-agy-link",
-   "stars": 375,
+   "stars": 376,
    "desc": "Google Antigravity (agy CLI) models for DeepSeek Harness — streaming chat, thinking, tool activity, usage, in-GUI Google OAuth login",
    "tags": [
     "antigravity",
@@ -4402,7 +4402,7 @@
    "author": "bruc3van",
    "type": "community",
    "repo": "https://github.com/bruc3van/dsmatrix",
-   "stars": 125,
+   "stars": 126,
    "desc": "基于 DeepSeek Harness (dsh) 的开源企业级桌面客户端与私有化管理平台。支持飞书/钉钉/企微/OIDC 接入、模型与 MCP 服务端代理、统一额度、场景包分发（插件/Skill/工具权限）、离线 Python、内网更新托管与防篡改审计；无企业配置时同一安装包可直接作为个人桌面端使用。",
    "tags": [
     "桌面端"
@@ -5140,7 +5140,7 @@
    "author": "awesome-dsh-plugin",
    "type": "index",
    "repo": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
-   "stars": 27351,
+   "stars": 27383,
    "desc": "A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表",
    "tags": [
     "精选"
@@ -5183,7 +5183,7 @@
    "author": "bruc3van",
    "type": "index",
    "repo": "https://github.com/bruc3van/awesome-dsh-plugin-pro",
-   "stars": 553,
+   "stars": 554,
    "desc": "DSH（DeepSeek Harness）插件审核目录与订阅源：30,000+ 核实仓库、300 编辑精选，驱动 DSH Market Pro 市场与发现页。Reviewed DSH plugin market directory & Discover feed — topic-spam filtered, daily updated.",
    "tags": [
     "精选",
@@ -5198,7 +5198,7 @@
    "author": "Zhiyuan-Fan",
    "type": "index",
    "repo": "https://github.com/Zhiyuan-Fan/Awesome-DeepSeek-Harness-Plugins",
-   "stars": 543,
+   "stars": 544,
    "desc": "Curated DeepSeek Harness (DSH) plugins, extensions, tools, skills, clients, runtimes, integrations, and verified references — English and Chinese.",
    "tags": [
     "精选"
@@ -5212,7 +5212,7 @@
    "author": "Dominic789654",
    "type": "index",
    "repo": "https://github.com/Dominic789654/awesome-deepseek-harness",
-   "stars": 478,
+   "stars": 479,
    "desc": "A curated list of plugins, skills, MCP servers, patch/profile layers, orchestrators & UIs for DeepSeek Harness (DSH). Visualization · PPT · Coding · Agents · Loops (auto-research) and more. #dsh",
    "tags": [
     "精选"
